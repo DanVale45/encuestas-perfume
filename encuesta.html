@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Perfumería Artesanal</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; padding: 20px; color: #333; }
+        .container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; }
+        .question { margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #eee; }
+        label { display: block; margin-bottom: 10px; font-weight: 600; }
+        .options { display: flex; gap: 20px; }
+        button { background-color: #3498db; color: white; padding: 12px 25px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-size: 18px; margin-top: 10px; transition: background 0.3s; }
+        button:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Encuesta sobre Perfumería Artesanal</h1>
+    <form id="encuestaForm">
+        
+        <!-- Pregunta 1 -->
+        <div class="question">
+            <label>1. ¿Siente usted que el perfume que utiliza pierde su aroma rápidamente debido a las altas temperaturas de nuestra ciudad?</label>
+            <div class="options">
+                <input type="radio" name="p1" value="si" required> Sí
+                <input type="radio" name="p1" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 2 -->
+        <div class="question">
+            <label>2. ¿Ha experimentado alguna vez irritación, manchas o enrojecimiento en la piel al usar perfumes bajo la exposición solar?</label>
+            <div class="options">
+                <input type="radio" name="p2" value="si" required> Sí
+                <input type="radio" name="p2" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 3 -->
+        <div class="question">
+            <label>3. ¿Estaría usted dispuesto(a) a cambiar su perfume comercial por uno artesanal si este garantizara una mayor duración en nuestro clima?</label>
+            <div class="options">
+                <input type="radio" name="p3" value="si" required> Sí
+                <input type="radio" name="p3" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 4 -->
+        <div class="question">
+            <label>4. ¿Considera usted que el precio de los perfumes comerciales de marca es elevado para su presupuesto habitual?</label>
+            <div class="options">
+                <input type="radio" name="p4" value="si" required> Sí
+                <input type="radio" name="p4" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 5 -->
+        <div class="question">
+            <label>5. ¿Prefiere usted aromas de origen natural (cítricos, florales, maderizados) sobre los aromas intensamente sintéticos?</label>
+            <div class="options">
+                <input type="radio" name="p5" value="si" required> Sí
+                <input type="radio" name="p5" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 6 -->
+        <div class="question">
+            <label>6. ¿Considera usted importante que un producto cosmético sea elaborado con ingredientes naturales y no con químicos sintéticos?</label>
+            <div class="options">
+                <input type="radio" name="p6" value="si" required> Sí
+                <input type="radio" name="p6" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 7 -->
+        <div class="question">
+            <label>7. ¿Recomendaría usted el uso de productos de perfumería elaborados localmente en Puerto Ordaz?</label>
+            <div class="options">
+                <input type="radio" name="p7" value="si" required> Sí
+                <input type="radio" name="p7" value="no"> No
+            </div>
+        </div>
+
+        <!-- Pregunta 8 -->
+        <div class="question">
+            <label>8. ¿Cree usted que la falta de fijación de los perfumes comerciales en nuestro clima contribuye a una percepción negativa de la higiene personal en espacios públicos de la ciudad?</label>
+            <div class="options">
+                <input type="radio" name="p8" value="si" required> Sí
+                <input type="radio" name="p8" value="no"> No
+            </div>
+        </div>
+
+        <button type="submit">Enviar Respuestas</button>
+    </form>
+</div>
+
+</body>
+</html>
